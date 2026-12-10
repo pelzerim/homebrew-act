@@ -1,6 +1,6 @@
 cask "agentic-crafting-table" do
-  version "0.31.0"
-  sha256 "6d011ed8370aa9dfe32ab60a9fc460a57ac8946504e9f76cb55a730ee80cd591"
+  version "0.32.0"
+  sha256 "c068bfda7a345bb3e07bf650255ecc4b971100dadc1d415a7d59a2ad59ca5794"
 
   url "https://github.com/pelzerim/agentic-crafting-table/releases/download/v#{version}/agentic-crafting-table-v#{version}-mac-arm64.zip"
   name "Agentic Crafting Table"
